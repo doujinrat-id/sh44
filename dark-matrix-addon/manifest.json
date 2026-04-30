@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Dark & Matrix Mode",
+  "version": "1.0",
+  "description": "Toggle between Dark Mode and Matrix Green theme for websites",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}
