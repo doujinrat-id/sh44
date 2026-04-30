@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 200px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      background-color: #2a2a3e;
+      color: #eaeaea;
+    }
+    
+    h3 {
+      margin: 0 0 15px 0;
+      text-align: center;
+      color: #4da6ff;
+    }
+    
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    
+    #darkBtn {
+      background-color: #1a1a2e;
+      color: #eaeaea;
+      border: 2px solid #4da6ff;
+    }
+    
+    #darkBtn:hover {
+      background-color: #4da6ff;
+      color: #1a1a2e;
+    }
+    
+    #matrixBtn {
+      background-color: #000000;
+      color: #00ff00;
+      border: 2px solid #00ff00;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    
+    #matrixBtn:hover {
+      background-color: #00ff00;
+      color: #000000;
+    }
+    
+    #offBtn {
+      background-color: #4a4a6a;
+      color: #eaeaea;
+      border: 2px solid #6a6a8a;
+    }
+    
+    #offBtn:hover {
+      background-color: #6a6a8a;
+      color: #1a1a2e;
+    }
+    
+    .status {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 10px;
+      color: #8a8aaa;
+    }
+  </style>
+</head>
+<body>
+  <h3>Theme Selector</h3>
+  <button id="darkBtn">🌙 Dark Mode</button>
+  <button id="matrixBtn">💻 Matrix Mode</button>
+  <button id="offBtn">⊘ Turn Off</button>
+  <div class="status" id="status">Current: None</div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

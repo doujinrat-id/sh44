@@ -1,0 +1,75 @@
+/* Dark Mode Styles */
+.dark-mode body {
+  background-color: #1a1a2e !important;
+  color: #eaeaea !important;
+}
+
+.dark-mode a {
+  color: #4da6ff !important;
+}
+
+.dark-mode pre, .dark-mode code {
+  background-color: #0f0f1a !important;
+  color: #00ff00 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+.dark-mode input, .dark-mode textarea {
+  background-color: #2a2a3e !important;
+  color: #eaeaea !important;
+  border: 1px solid #4a4a6a !important;
+}
+
+/* Matrix Green Theme Styles */
+.matrix-mode body {
+  background-color: #000000 !important;
+  color: #00ff00 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+.matrix-mode a {
+  color: #00cc00 !important;
+  text-decoration: none !important;
+}
+
+.matrix-mode a:hover {
+  color: #00ff00 !important;
+  text-decoration: underline !important;
+}
+
+.matrix-mode pre, .matrix-mode code {
+  background-color: #0a0a0a !important;
+  color: #00ff00 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+  border: 1px solid #003300 !important;
+}
+
+.matrix-mode input, .matrix-mode textarea {
+  background-color: #001100 !important;
+  color: #00ff00 !important;
+  border: 1px solid #004400 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+.matrix-mode h1, .matrix-mode h2, .matrix-mode h3, 
+.matrix-mode h4, .matrix-mode h5, .matrix-mode h6 {
+  color: #00ff00 !important;
+  text-shadow: 0 0 5px #00ff00 !important;
+}
+
+.matrix-mode ::selection {
+  background-color: #00ff00 !important;
+  color: #000000 !important;
+}
+
+.matrix-mode ::-webkit-scrollbar {
+  width: 10px;
+}
+
+.matrix-mode ::-webkit-scrollbar-track {
+  background: #000000 !important;
+}
+
+.matrix-mode ::-webkit-scrollbar-thumb {
+  background: #00ff00 !important;
+}
