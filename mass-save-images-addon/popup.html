@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 320px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 16px;
+      text-align: center;
+    }
+    .stats {
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    .stats p {
+      margin: 5px 0;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    #saveAll {
+      background: #4CAF50;
+      color: white;
+    }
+    #saveAll:hover {
+      background: #45a049;
+    }
+    #saveSelected {
+      background: #2196F3;
+      color: white;
+    }
+    #saveSelected:hover {
+      background: #1976D2;
+    }
+    #toggleSelection {
+      background: #FF9800;
+      color: white;
+    }
+    #toggleSelection:hover {
+      background: #F57C00;
+    }
+    #toggleSelection.active {
+      background: #d32f2f;
+    }
+    #toggleSelection.active:hover {
+      background: #b71c1c;
+    }
+    .options {
+      margin: 15px 0;
+    }
+    .options label {
+      display: block;
+      margin: 5px 0;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 5px;
+      box-sizing: border-box;
+    }
+    .status {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      display: none;
+    }
+    .status.success {
+      background: #d4edda;
+      color: #155724;
+      display: block;
+    }
+    .status.error {
+      background: #f8d7da;
+      color: #721c24;
+      display: block;
+    }
+    .status.info {
+      background: #d1ecf1;
+      color: #0c5460;
+      display: block;
+    }
+    .selection-info {
+      background: #fff3cd;
+      color: #856404;
+      padding: 8px;
+      border-radius: 5px;
+      margin: 10px 0;
+      display: none;
+    }
+    .selection-info.visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h2>Mass Save Images</h2>
+  
+  <div class="stats">
+    <p>Images found: <strong id="imageCount">0</strong></p>
+    <p id="selectedInfo" style="display: none;">Selected: <strong id="selectedCount">0</strong></p>
+  </div>
+
+  <button id="toggleSelection">🖱️ Drag Select Mode: OFF</button>
+  <div id="selectionInfo" class="selection-info">
+    Drag on the page to select images. Release to finalize selection.
+  </div>
+
+  <div class="options">
+    <label>
+      <input type="checkbox" id="filterBySize">
+      Only images > 10KB
+    </label>
+    <label>
+      <input type="checkbox" id="skipDuplicates" checked>
+      Skip duplicates
+    </label>
+    <label>
+      Filename prefix:
+      <input type="text" id="filenamePrefix" placeholder="image_">
+    </label>
+  </div>
+
+  <button id="saveAll">Save All Images</button>
+  <button id="saveSelected">Save Selected Only</button>
+
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
