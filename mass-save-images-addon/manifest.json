@@ -1,11 +1,12 @@
 {
   "manifest_version": 2,
   "name": "Mass Save Images",
-  "version": "1.0",
-  "description": "A Firefox addon to mass save images from the current page",
+  "version": "1.1",
+  "description": "A Firefox addon to mass save images from the current page with drag selection",
   "permissions": [
     "activeTab",
-    "downloads"
+    "downloads",
+    "tabs"
   ],
   "browser_action": {
     "default_title": "Mass Save Images",
@@ -22,5 +23,8 @@
       "matches": ["<all_urls>"],
       "js": ["content.js"]
     }
-  ]
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  }
 }

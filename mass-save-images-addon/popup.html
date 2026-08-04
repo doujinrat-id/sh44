@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <style>
     body {
-      width: 300px;
+      width: 320px;
       padding: 15px;
       font-family: Arial, sans-serif;
       font-size: 14px;
@@ -46,6 +46,19 @@
     #saveSelected:hover {
       background: #1976D2;
     }
+    #toggleSelection {
+      background: #FF9800;
+      color: white;
+    }
+    #toggleSelection:hover {
+      background: #F57C00;
+    }
+    #toggleSelection.active {
+      background: #d32f2f;
+    }
+    #toggleSelection.active:hover {
+      background: #b71c1c;
+    }
     .options {
       margin: 15px 0;
     }
@@ -79,6 +92,17 @@
       color: #0c5460;
       display: block;
     }
+    .selection-info {
+      background: #fff3cd;
+      color: #856404;
+      padding: 8px;
+      border-radius: 5px;
+      margin: 10px 0;
+      display: none;
+    }
+    .selection-info.visible {
+      display: block;
+    }
   </style>
 </head>
 <body>
@@ -86,11 +110,17 @@
   
   <div class="stats">
     <p>Images found: <strong id="imageCount">0</strong></p>
+    <p id="selectedInfo" style="display: none;">Selected: <strong id="selectedCount">0</strong></p>
+  </div>
+
+  <button id="toggleSelection">🖱️ Drag Select Mode: OFF</button>
+  <div id="selectionInfo" class="selection-info">
+    Drag on the page to select images. Release to finalize selection.
   </div>
 
   <div class="options">
     <label>
-      <input type="checkbox" id="filterBySize" checked>
+      <input type="checkbox" id="filterBySize">
       Only images > 10KB
     </label>
     <label>
